@@ -1,0 +1,9 @@
+# Virtual Environment
+venv/
+
+# Python
+__pycache__/
+
+# Public folder contents
+public/*
+!public/.gitkeep
